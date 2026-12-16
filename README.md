@@ -1,4 +1,6 @@
-# XQC风格提示词 · xQc-Style Prompts
+# xQc-Style Prompts
+
+**English** · [Simplified Chinese](./README.zh-CN.md)
 
 **The Light of Humanity.** A prompt rewriting skill that turns any prompt into an xQc-style rant that makes AI tremble.
 
