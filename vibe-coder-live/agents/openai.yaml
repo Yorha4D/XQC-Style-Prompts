@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude鬼见愁(XQC咆哮Vibe)"
+  short_description: "把需求讲成现场演示，复现主播的改口、脑补、派活和验收反应"
+  default_prompt: "用 $vibe-coder-live 的口吻，把我的需求讲给 AI 听，让我看到你最想验收的那一秒。"
